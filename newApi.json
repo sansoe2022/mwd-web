@@ -18,39 +18,12 @@
     "message": "Admin ကို ဆက်သွယ်ပါ။",
     "contacts": [
       {
-        "id": "facebook",
-        "enabled": true,
-        "label": "Facebook",
-        "url": "https://www.facebook.com/share/1aC4MWzEQk/",
-        "platform": "facebook",
-        "icon": "facebook",
-        "iconUrl": ""
-      },
-      {
-        "id": "messenger",
-        "enabled": true,
-        "label": "Messenger",
-        "url": "https://m.me/sansoe2021",
-        "platform": "messenger",
-        "icon": "messenger",
-        "iconUrl": ""
-      },
-      {
         "id": "telegram",
         "enabled": true,
         "label": "Telegram",
         "url": "https://t.me/sansoe2021",
         "platform": "telegram",
         "icon": "telegram",
-        "iconUrl": ""
-      },
-      {
-        "id": "line",
-        "enabled": true,
-        "label": "Line",
-        "url": "https://line.me/ti/p/Y9N3qqio-r",
-        "platform": "line",
-        "icon": "line",
         "iconUrl": ""
       },
       {
